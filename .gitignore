@@ -1,0 +1,9 @@
+cloudenv/
+__pycache__/
+*.pyc
+outputs/
+
+.vscode/
+.idea/
+
+.env

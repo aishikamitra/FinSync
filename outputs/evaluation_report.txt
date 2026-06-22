@@ -1,0 +1,10 @@
+Class,precision,recall,f1-score,support
+Healthy,1.0,1.0,1.0,16.0
+Bursty,1.0,1.0,1.0,3.0
+DevBox,1.0,1.0,1.0,2.0
+Oversized,1.0,1.0,1.0,3.0
+Idle,1.0,1.0,1.0,4.0
+Zombie,1.0,1.0,1.0,2.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,30.0
+weighted avg,1.0,1.0,1.0,30.0

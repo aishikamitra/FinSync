@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "password_hash": "c4ccaf90034c199f7fc8976c08782bc667b9535571d87e1862c92a76a751b86b",
+    "salt": "86e16557bf90a21902b8de1fea6d1399",
+    "email": "admin@finsync.local",
+    "created_at": "2026-06-15T10:01:20.298870"
+  },
+  "aishika": {
+    "password_hash": "f5ef526f4ef1bdcebd341f58c4db5f2f050e39f64d8618e8b0b53df63d5005a6",
+    "salt": "eadc546636c83d951eee9c512bb6c9d4",
+    "email": "23052052@kiit.ac.in",
+    "created_at": "2026-06-15T10:07:45.174091"
+  }
+}
